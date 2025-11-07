@@ -1,4 +1,4 @@
-Administrador
+# Administrador
 
 1. Historia 1 – Crear talleres
 
@@ -29,7 +29,7 @@ Administrador
 
 
 
-Organizador / Docente
+# Organizador / Docente
 
 5. Historia 5 – Registrar asistencia
 

@@ -55,3 +55,30 @@
 8. Historia 8 – Generar certificados
 
 > Como organizador, quiero emitir certificados automáticos de asistencia o participación para reconocer la participación de los estudiantes.
+
+# Participante / Estudiante
+
+9. Historia 9 – Inscribirme en un taller
+
+> Como participante, quiero ver los talleres disponibles e inscribirme fácilmente para participar en los eventos que me interesen.
+
+
+
+
+10. Historia 10 – Recibir confirmaciones
+
+> Como participante, quiero recibir notificaciones o correos de confirmación al inscribirme o al acercarse la fecha del taller para no perder el evento.
+
+
+
+
+11. Historia 11 – Consultar mis certificados
+
+> Como participante, quiero consultar y descargar mis certificados digitales para comprobar mi participación en los talleres.
+
+
+
+
+12. Historia 12 – Evaluar el taller
+
+> Como participante, quiero responder una encuesta de satisfacción después del taller para dar mi opinión y contribuir a mejorar futuros eventos.

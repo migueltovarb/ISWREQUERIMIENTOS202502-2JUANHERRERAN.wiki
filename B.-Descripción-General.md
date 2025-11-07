@@ -1,5 +1,8 @@
 # 2.1 Perspectiva del Producto
 El Sistema de Gestión de Talleres y Seminarios se desarrollará como una aplicación web y móvil basada en arquitectura cliente-servidor. Permitirá la interacción simultánea de múltiples usuarios, gestionando toda la información en una base de datos centralizada. El sistema estará diseñado para ser escalable y adaptable a futuras necesidades académicas, como la integración con otros servicios institucionales (por ejemplo, sistemas de matrícula, correo institucional y biblioteca digital).
+
+<img width="584" height="481" alt="image" src="https://github.com/user-attachments/assets/f8a3684e-d37f-434d-ad23-02c3ff1c073f" />
+
 # 2.2 Funciones del Producto
 - Registro, modificación y eliminación de talleres y seminarios.
 - Inscripción automatizada de participantes con validación de cupos.
@@ -14,6 +17,8 @@ El sistema contempla tres clases principales de usuarios:
 - **Administrador:** tiene acceso completo al sistema, puede crear y modificar eventos, gestionar usuarios, generar reportes y emitir certificados.
 - **Organizador/Docente:** administra los talleres asignados, valida la asistencia y puede subir material académico.
 - **Participante/Estudiante:** se inscribe a los talleres, consulta información, accede a materiales y descarga certificados.
+<img width="603" height="484" alt="image" src="https://github.com/user-attachments/assets/135b95f8-4628-4822-a276-75acd2a66e7c" />
+
 # 2.4 Entorno Operativo
 El sistema funcionará en navegadores web modernos (Chrome, Edge, Firefox) y dispositivos móviles. La base de datos será MySQL y el desarrollo se realizará con tecnologías como PHP, Python o frameworks modernos. Toda la comunicación entre cliente y servidor se efectuará mediante HTTPS para garantizar la seguridad de la información.
 # 2.5 Restricciones de Diseño e Implementación

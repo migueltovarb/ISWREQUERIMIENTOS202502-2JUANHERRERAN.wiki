@@ -1,7 +1,7 @@
 # 4.1 Gestión de Talleres y Seminarios
-REQ-1: Registrar nombre, descripción, ponente, modalidad, fecha, hora, duración, lugar o enlace, cupos, requisitos y costo.
-REQ-2: Permitir a administradores crear, modificar o eliminar talleres.
-REQ-3: Permitir a los organizadores subir materiales o grabaciones relacionadas.
+### REQ-1: Registrar nombre, descripción, ponente, modalidad, fecha, hora, duración, lugar o enlace, cupos, requisitos y costo.
+### REQ-2: Permitir a administradores crear, modificar o eliminar talleres.
+### REQ-3: Permitir a los organizadores subir materiales o grabaciones relacionadas.
 <img width="670" height="438" alt="image" src="https://github.com/user-attachments/assets/d798e4df-bd72-4a0a-a35d-d557791456a0" />
 
 # 4.2 Inscripción y Confirmaciones

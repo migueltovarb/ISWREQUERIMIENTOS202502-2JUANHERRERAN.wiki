@@ -7,7 +7,9 @@ El documento utiliza un lenguaje formal, técnico y estructurado. Los requisitos
 # 1.3 Audiencia Prevista y Sugerencias de Lectura
 La audiencia de este documento incluye al equipo de desarrollo, analistas de requisitos, administradores del sistema, docentes responsables de talleres y seminarios, estudiantes participantes, y al profesor del curso de Ingeniería de Requisitos. Se recomienda iniciar la lectura en la sección de descripción general para comprender el contexto del sistema, seguida de los apartados de interfaces externas y características del sistema donde se detallan los requisitos funcionales.
 # 1.4 Alcance del Producto
-El sistema permitirá administrar de forma integral los talleres y seminarios ofrecidos por la universidad. Entre sus objetivos principales están: registrar los eventos académicos, permitir la inscripción en línea de los estudiantes, gestionar la asistencia, almacenar materiales, emitir certificados digitales y generar reportes estadísticos. El sistema sustituirá los procesos manuales actuales por un entorno digital eficiente, contribuyendo a la transformación tecnológica institucional.
+El Sistema de Gestión de Talleres y Seminarios está orientado a apoyar los procesos institucionales relacionados con la planificación, inscripción, seguimiento y certificación de actividades académicas. Su alcance incluye la gestión de la información de los eventos, el registro de participantes, el control de asistencia y la generación de certificados.
+
+El sistema se limita a la administración de talleres y seminarios ofrecidos por la Universidad Cooperativa de Colombia y no contempla procesos académicos externos, gestión de nómina docente, evaluación de desempeño, ni la administración de otros tipos de eventos institucionales. También excluye el diseño de contenidos académicos y las actividades propias de plataformas de aprendizaje virtual.
 # 1.5 Referencias
 - IEEE Std 830-1998: Especificación de Requisitos de Software (SRS)
 - Manual institucional UCC

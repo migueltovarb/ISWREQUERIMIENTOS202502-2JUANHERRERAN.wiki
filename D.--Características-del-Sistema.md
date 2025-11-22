@@ -2,8 +2,8 @@
 
 | ID | Título |
 |---|---|
-| [HU001]() | Crear talleres o seminarios |
-| [HU007]() | Gestionar cupos de talleres |
+| [HU001](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/1) | Crear talleres o seminarios |
+| [HU007](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/7) | Gestionar cupos de talleres |
 
 ---
 
@@ -11,8 +11,8 @@
 
 | ID | Título |
 |---|---|
-| [HU008]() | Crear ponentes |
-| [HU009]() | Editar ponentes |
+| [HU008](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/8) | Crear ponentes |
+| [HU009](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/9) | Editar ponentes |
 
 ---
 
@@ -20,8 +20,8 @@
 
 | ID | Título |
 |---|---|
-|[HU010]() | Subir materiales a talleres |
-|[HU011]() | Eliminar materiales de talleres |
+|[HU010](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/10) | Subir materiales a talleres |
+|[HU011](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/11) | Eliminar materiales de talleres |
 
 ---
 
@@ -29,7 +29,7 @@
 
 | ID | Título |
 |---|---|
-|[HU002]() | Inscribir usuario en taller o seminario |
+|[HU002](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/2) | Inscribir usuario en taller o seminario |
 
 ---
 
@@ -37,7 +37,7 @@
 
 | ID | Título |
 |---|---|
-|[HU003]() | Realizar pago en línea de taller |
+|[HU003](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/3) | Realizar pago en línea de taller |
 
 ---
 
@@ -45,8 +45,8 @@
 
 | ID | Título |
 |---|---|
-| [HU004]() | Recibir materiales previos del taller |
-| [HU005]() | Descargar materiales previos del taller |
+| [HU004](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/4) | Recibir materiales previos del taller |
+| [HU005](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/5) | Descargar materiales previos del taller |
 
 ---
 
@@ -54,7 +54,7 @@
 
 | ID | Título |
 |---|---|
-|[HU006]() | Descargar certificado al finalizar taller |
+|[HU006](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2JUANHERRERAN/issues/6) | Descargar certificado al finalizar taller |
 
 ---
 

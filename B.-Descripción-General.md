@@ -37,6 +37,9 @@ Participante/Estudiante: se inscribe en talleres, consulta información, accede 
 
 # 2.4 Diagrama de Clases
 
+<img width="613" height="609" alt="image" src="https://github.com/user-attachments/assets/dd13ba2f-0bad-4dca-b7e3-57a743190cdb" />
+
+
 # 2.5 Entorno Operativo
 
 Web: navegadores modernos (Chrome, Edge, Firefox).

@@ -1,11 +1,67 @@
 # 3.1 Interfaces de Usuario
-La interfaz será clara, intuitiva y coherente con la identidad visual institucional. Contará con menús desplegables, formularios de registro y paneles administrativos. El diseño será adaptable a distintos tamaños de pantalla y accesible para personas con discapacidades visuales.
 
-<img width="736" height="480" alt="image" src="https://github.com/user-attachments/assets/5814fcc8-e7f0-4eee-874d-43b73545ac36" />
+La interfaz será clara, intuitiva y coherente con la identidad visual institucional.
+Contará con:
+
+Menús desplegables para navegación.
+
+Formularios de registro y edición de talleres, seminarios y usuarios.
+
+Paneles administrativos con acceso según roles (Administrador, Organizador/Docente, Participante).
+
+Diseño adaptable (responsive) a distintos tamaños de pantalla: desktop, tablet y móvil.
+
+Accesibilidad para personas con discapacidades visuales (uso de colores contrastantes y etiquetas descriptivas).
+
+Style Tile:
+
+Paleta de colores: colores institucionales, con tonos primarios, secundarios y de acento.
+
+Tipografía: fuente principal para títulos y cuerpo de texto, con jerarquía clara.
+
+Botones: colores diferenciados según acción (guardar, cancelar, eliminar).
+
+Iconografía: consistente con la identidad visual.
+(Aquí se puede incluir una imagen del style tile)
+
+<img width="735" height="453" alt="image" src="https://github.com/user-attachments/assets/8322dac4-18d8-4565-9b2b-105e94658f97" />
+
 
 # 3.2 Interfaces de Hardware
-El sistema podrá ejecutarse en cualquier equipo con conexión a Internet. Los requerimientos mínimos son un procesador de doble núcleo, 2 GB de RAM y navegador actualizado.
-# 3.3 Interfaces de Software
-El sistema se integrará con la base de datos MySQL, y podrá interactuar con aplicaciones externas mediante APIs REST. También se permitirá la exportación e importación de datos en formatos comunes (CSV, PDF, Excel).
+
+El sistema podrá ejecutarse en cualquier equipo con conexión a Internet.
+Requerimientos mínimos:
+
+Procesador de doble núcleo o superior.
+
+2 GB de RAM.
+
+Navegador web actualizado (Chrome, Edge, Firefox).
+
+Resolución de pantalla mínima: 1024x768 píxeles.
+
+3.3 Interfaces de Software
+
+El sistema estará desarrollado sobre tecnologías web modernas e interactuará con:
+
+Base de datos MySQL.
+
+Aplicaciones externas mediante APIs REST.
+
+Exportación e importación de datos en formatos CSV, PDF y Excel.
+
+Software adicional requerido:
+
+Navegador web moderno compatible con HTML5, CSS3 y JavaScript.
+
+Servidor web Apache o Nginx con soporte para PHP 8.x o Python 3.12 (dependiendo del framework elegido).
+
 # 3.4 Interfaces de Comunicación
-Toda comunicación entre el cliente y el servidor será cifrada. Se usarán protocolos seguros HTTPS y se habilitarán notificaciones automáticas por correo.
+
+Toda comunicación entre cliente y servidor será cifrada.
+
+Protocolos seguros HTTPS para transmisión de datos.
+
+Notificaciones automáticas mediante correo electrónico.
+
+Integración opcional con servicios de mensajería o notificaciones push en dispositivos móviles.

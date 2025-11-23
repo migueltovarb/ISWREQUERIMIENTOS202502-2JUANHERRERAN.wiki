@@ -40,7 +40,7 @@ Navegador web actualizado (Chrome, Edge, Firefox).
 
 Resolución de pantalla mínima: 1024x768 píxeles.
 
-3.3 Interfaces de Software
+# 3.3 Interfaces de Software
 
 El sistema estará desarrollado sobre tecnologías web modernas e interactuará con:
 
